@@ -1,0 +1,118 @@
+/* ===== BODY ===== */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#dff6ff,#f6fff8);
+    margin:0;
+    padding:20px;
+    color:#333;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== TITLE ===== */
+h1{
+    text-align:center;
+    color:#2c7be5;
+}
+
+h2{
+    color:#27ae60;
+    margin-top:30px;
+}
+
+/* ===== FORM ===== */
+form{
+    background:#f8fbff;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+input, select{
+    padding:10px;
+    margin:5px 0;
+    width:100%;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:15px;
+}
+
+/* ===== BUTTON ===== */
+button{
+    background:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:10px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1a68d1;
+}
+
+/* ===== TABLE ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+th{
+    background:#2c7be5;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+tr:nth-child(even){
+    background:#f7f9fc;
+}
+
+/* ===== LINK BUTTON ===== */
+a{
+    text-decoration:none;
+    padding:6px 10px;
+    border-radius:6px;
+    color:white;
+    font-size:14px;
+}
+
+a[href*="hapus"]{
+    background:#e74c3c;
+}
+
+a[href*="edit"]{
+    background:#f39c12;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:700px){
+    body{
+        padding:10px;
+    }
+
+    .container{
+        padding:15px;
+    }
+
+    table, th, td{
+        font-size:13px;
+    }
+}

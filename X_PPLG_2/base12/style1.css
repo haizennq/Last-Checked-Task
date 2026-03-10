@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    background-color: #fff5f8;
+    background-image: radial-gradient(#fce4ec 1px, transparent 1px);
+    background-size: 20px 20px; 
+    font-family: 'Poppins', sans-serif;
+    color: #5d4037;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    margin: 0;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #ff80ab;
+    text-shadow: 2px 2px white;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h1::before, h1::after {
+    content: ' 🐾 ';
+    font-size: 1.5rem;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    border: 3px solid #f8bbd0;
+    box-shadow: 0 8px 0px #f48fb1;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+label {
+    font-weight: 600;
+    color: #d81b60;
+}
+
+input[type="text"] {
+    border: 2px solid #fce4ec;
+    border-radius: 15px;
+    padding: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #ff80ab;
+    box-shadow: 0 0 5px #ff80ab;
+}
+
+input[type="submit"], button {
+    background-color: #ff80ab;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 5px;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #f06292;
+    transform: scale(1.05);
+}
+
+table {
+    width: 90%;
+    max-width: 700px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(244, 143, 177, 0.2);
+    border: 2px solid #f8bbd0;
+}
+
+th {
+    background-color: #fce4ec;
+    color: #ad1457;
+    padding: 15px;
+    font-weight: 600;
+    border-bottom: 2px solid #f8bbd0;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #fff1f6;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+a {
+    color: #ff4081;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+a:hover {
+    color: #880e4f;
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background: #f8bbd0;
+    width: 50%;
+    margin: 30px 0;
+}
+
+button {
+    background-color: #fce4ec;
+    color: #ad1457;
+    border: 2px solid #f8bbd0;
+}
